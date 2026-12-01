@@ -1,0 +1,1 @@
+Keep this file only if AI tools were used for this model. Note which tools, for what, and how the output was reviewed and tested. Otherwise delete it.

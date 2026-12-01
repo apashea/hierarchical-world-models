@@ -1,0 +1,8 @@
+# Library set still under discussion. Agree changes with the group.
+numpy
+matplotlib
+#jax
+#gymnasium
+#minigrid
+#inferactively-pymdp
+pytest

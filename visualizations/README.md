@@ -1,0 +1,1 @@
+Figures produced by scripts go in visualizations/<script>/. Everything here is git-ignored except this file. To push a specific figure, tell the maintainer, who will add it with `git add -f`.
