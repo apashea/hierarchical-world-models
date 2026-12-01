@@ -1,4 +1,3 @@
-
 | Path | Purpose |
 |---|---|
 | `README.md` | This file: repository overview, structure and setup. |
